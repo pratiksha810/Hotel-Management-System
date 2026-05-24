@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anniversary Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #FF8C00;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+        input, textarea, select {
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        input:focus, textarea:focus, select:focus {
+            border-color: #FF8C00;
+            outline: none;
+            box-shadow: 0 0 10px rgba(255, 140, 0, 0.5);
+        }
+        .checkbox-group {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+        }
+        .checkbox-item {
+            margin: 10px 0;
+        }
+        .checkbox-item input {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        .checkbox-item label {
+            margin-top: 0;
+            display: inline;
+            font-weight: normal;
+            cursor: pointer;
+        }
+        button {
+            margin-top: 25px;
+            padding: 12px;
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 140, 0, 0.4);
+        }
+        .section-title {
+            color: #FF8C00;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            border-bottom: 2px solid #FF8C00;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎂 Anniversary Booking Form 🎂</h1>
+        <form>
+            <label for="husband">Husband Name:</label>
+            <input type="text" id="husband" name="husband" required>
+
+            <label for="wife">Wife Name:</label>
+            <input type="text" id="wife" name="wife" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="date">Anniversary Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="years">Years of Marriage:</label>
+            <input type="number" id="years" name="years" min="1" required>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="20" required>
+
+            <div class="section-title">🍽️ Catering Options</div>
+            <label for="catering">Catering Service:</label>
+            <select id="catering" name="catering" required>
+                <option value="">Select Catering Option</option>
+                <option value="veg_premium">Vegetarian - Premium Menu</option>
+                <option value="nonveg">Non-Vegetarian Menu</option>
+                <option value="mix">Mixed Menu (Veg + Non-Veg)</option>
+                <option value="luxury">Luxury Menu</option>
+            </select>
+
+            <div class="section-title">🌹 Anniversary Decoration</div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="flowers" name="decoration" value="flowers">
+                    <label for="flowers">Rose & Floral Arrangements</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="candles" name="decoration" value="candles">
+                    <label for="candles">Romantic Candle Setup</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="lighting" name="decoration" value="lighting">
+                    <label for="lighting">Ambient Mood Lighting</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="backdrop" name="decoration" value="backdrop">
+                    <label for="backdrop">Background Decoration</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="cake" name="decoration" value="cake">
+                    <label for="cake">Special Cake Arrangement</label>
+                </div>
+            </div>
+
+            <div class="section-title">🎵 Entertainment</div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="dj" name="entertainment" value="dj">
+                    <label for="dj">DJ with Romantic Music</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="photography" name="entertainment" value="photography">
+                    <label for="photography">Professional Photography</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="videography" name="entertainment" value="videography">
+                    <label for="videography">Professional Videography</label>
+                </div>
+            </div>
+
+            <div class="section-title">📋 Hall Selection</div>
+            <label for="halltype">Hall Type:</label>
+            <select id="halltype" name="halltype" required>
+                <option value="">Select Hall Type</option>
+                <option value="intimate">Intimate Hall</option>
+                <option value="garden">Garden Hall - Romantic Ambiance</option>
+                <option value="ballroom">Grand Ballroom</option>
+                <option value="royal">⭐ ROYAL HALL ⭐ - Premium Space</option>
+            </select>
+
+            <label for="description">Special Requests:</label>
+            <textarea id="description" name="description" rows="4" placeholder="Share your special memories, music preferences, or any special requests..."></textarea>
+
+            <button type="submit">💕 Book Anniversary Celebration Now</button>
+        </form>
+    </div>
+</body>
+</html>

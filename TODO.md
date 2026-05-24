@@ -1,0 +1,1 @@
+# Task: Add "Book Now" button to the side of the home page (hms.html), linking to weddingbookings/index.html\n\n## Steps:\n- [x] Step 1: Add fixed right sidebar with \"BOOK NOW\" button to hms.html\n- [x] Step 2: Add similar sidebar to wedding hall.html for consistency\n- [ ] Step 3: Test the pages in browser\n- [ ] Step 4: Mark complete

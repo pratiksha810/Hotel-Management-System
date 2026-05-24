@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reception Booking Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #FF6B6B;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+        input, textarea, select {
+            padding: 10px;
+            margin-top: 5px;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        input:focus, textarea:focus, select:focus {
+            border-color: #FF6B6B;
+            outline: none;
+            box-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+        }
+        .checkbox-group {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+        }
+        .checkbox-item {
+            margin: 10px 0;
+        }
+        .checkbox-item input {
+            margin-right: 8px;
+            cursor: pointer;
+        }
+        .checkbox-item label {
+            margin-top: 0;
+            display: inline;
+            font-weight: normal;
+            cursor: pointer;
+        }
+        button {
+            margin-top: 25px;
+            padding: 12px;
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E72 100%);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+        .section-title {
+            color: #FF6B6B;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            border-bottom: 2px solid #FF6B6B;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎊 Reception Booking Form 🎊</h1>
+        <form>
+            <label for="groom">Groom Name:</label>
+            <input type="text" id="groom" name="groom" required>
+
+            <label for="bride">Bride Name:</label>
+            <input type="text" id="bride" name="bride" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="date">Reception Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="50" required>
+
+            <div class="section-title">🍽️ Catering Options</div>
+            <label for="catering">Catering Service:</label>
+            <select id="catering" name="catering" required>
+                <option value="">Select Catering Option</option>
+                <option value="veg_premium">Vegetarian - Premium Menu</option>
+                <option value="veg_luxury">Vegetarian - Luxury Menu</option>
+                <option value="nonveg">Non-Vegetarian Menu</option>
+                <option value="mix">Mixed Menu (Veg + Non-Veg)</option>
+                <option value="luxury">Luxury Premium Menu</option>
+            </select>
+
+            <div class="section-title">🎨 Reception Decoration</div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="stage" name="decoration" value="stage">
+                    <label for="stage">Stage Decoration</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="lighting" name="decoration" value="lighting">
+                    <label for="lighting">Professional Lighting</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="flowers" name="decoration" value="flowers">
+                    <label for="flowers">Floral Arrangements</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="table" name="decoration" value="table">
+                    <label for="table">Table Centerpieces</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="backdrop" name="decoration" value="backdrop">
+                    <label for="backdrop">Photo Backdrop</label>
+                </div>
+            </div>
+
+            <div class="section-title">🎵 Entertainment</div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="dj" name="entertainment" value="dj">
+                    <label for="dj">DJ Service</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="photography" name="entertainment" value="photography">
+                    <label for="photography">Professional Photography</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="videography" name="entertainment" value="videography">
+                    <label for="videography">Professional Videography</label>
+                </div>
+            </div>
+
+            <div class="section-title">📋 Hall Selection</div>
+            <label for="halltype">Hall Type:</label>
+            <select id="halltype" name="halltype" required>
+                <option value="">Select Hall Type</option>
+                <option value="ballroom">Grand Ballroom</option>
+                <option value="garden">Garden Hall</option>
+                <option value="combined">Combined Hall & Lawn</option>
+                <option value="royal">⭐ ROYAL HALL ⭐ - Premium Space</option>
+            </select>
+
+            <label for="description">Special Requests:</label>
+            <textarea id="description" name="description" rows="4" placeholder="Enter any special requests..."></textarea>
+
+            <button type="submit">📝 Book Reception Now</button>
+        </form>
+    </div>
+</body>
+</html>

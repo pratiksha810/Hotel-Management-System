@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<style>
+body{background-color:white;}
+ul
+{
+margin-left:0px;
+margin-top:10px;
+list-style: none;
+}
+ul li
+{
+float: left;
+width: 168px;
+height: 40px;
+background-color:#E89E00;
+opacity:1;
+line-height: 40px;
+text-align: center;
+font-size: 20px;
+margin-right:2px;
+border-radius: 20px;
+border: 4px solid gray;
+}
+ul li a
+{
+text-decoration:none;
+color:#000000;
+display:block;
+}
+
+ul li a:hover
+{
+background-color:#0EA101  ;
+border-radius: 20px;
+}
+ul li ul li
+{
+display:none;
+font-size: 15px;
+}
+ul li:hover ul li
+{
+display:block;
+}
+.meet{
+margin-top:100px;
+color:black;
+font-family:arial;
+font-size:20px;
+}
+.abuzar{
+	position: relative;
+    text-align: center;
+    color: white;
+	}
+.centered 
+	{
+	margin-bottom:70px;
+	border:4px;
+	border-color:white;
+	 position: absolute;
+    font-family:arial;
+	font-size:20px;
+    background-color:black;
+	opacity:0.5;
+	filter:alpha(opacity=50);
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+	}
+.ak{font-family:arial;
+}
+.booking-links {
+  margin-top: 20px;
+}
+.booking-link {
+  display: inline-block;
+  min-width: 250px;
+  margin: 8px 10px;
+  padding: 14px 22px;
+  background-color: #E89E00;
+  color: #000;
+  text-decoration: none;
+  text-align: center;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 3px solid gray;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.booking-link.secondary {
+  background-color: #fff;
+  color: #000;
+  border-color: #E89E00;
+}
+.booking-link:hover {
+  opacity: 0.95;
+}
+.booking-link.secondary:hover {
+  background-color: #E89E00;
+  color: #000;
+}
+</style>
+<body>
+<div class="abuzar">
+<img src="hotels (1).jpg" height="250" width="1280">
+ <div class="centered"><form><h1>AVENUE: WEDDING HALL</h1></form></div>
+</div>
+<div class="meet">
+	<ul>
+	<li><a href="hms.html">HOME</a></li>
+	
+</ul>
+<br>
+<h1>WEDDING HALL: CELEBRATIONS SO MEMORABLE.</h1>
+</div>
+<div class="ak">
+<h2>Special rates in our spacious, luxury hotel rooms and suites for your guests.</h2>
+<h2>Beautifully decorated venues with fresh floral centrepieces.</h2>
+</div>
+<hr/>
+
+<center><img src="indian-clipart-reception-17.jpg" height="400px" width="800px"></center>
+<hr/>
+<div class="ak">
+<h2><center>Hold Weddings Of Your Dream At Our Seven Star Hotel.</center></h2>
+<body background="llll.jpg"></body>
+	<br>
+ <h2><center>WEDDING BOOKING OPTIONS</center></h2>
+<BR>
+	<center>
+FIRST NAME:<INPUT TYPE="TEXT" VALUE="" SIZE="30" onfocus="abc(this)" ID="FN" onblur="fn()">
+<BR>
+	<br>
+LAST NAME:<INPUT TYPE="TEXT" VALUE="" SIZE="30" onfocus="abc(this)" ID="LN" onblur="fn2()">
+<BR>
+	<br>
+MOBILE NO:<INPUT TYPE="TEXT" VALUE="" SIZE="30" onfocus="abc(this)" ID="LN" onblur="fn2()">
+<BR>
+	<BR>
+EMAIL ID:<INPUT TYPE="TEXT" VALUE="" SIZE="30" onfocus="abc(this)" ID="LN" onblur="fn2()">
+<BR>
+	<br>
+	<br>
+<select>
+<option value="RECEPTION">RECEPTION</option>
+</select></center>
+
+	<br><center>
+DECORATION SERVICE: <input type="checkbox" id="decoration"> We will decorate the hall for you
+	<br>
+	<br>
+NUMBER OF GUESTS:<INPUT TYPE="NUMBER" VALUE="" SIZE="30" onfocus="abc(this)">
+<BR>
+	<br>
+EVENT DATE     :<INPUT TYPE="DATE" VALUE="" SIZE="30" onfocus="abc(this)">
+<BR>
+	
+</center>
+<center>---------------------------------------------------------------------------------------------------</center>
+<BR><center>
+	
+DATE OF BOOKING   :<INPUT TYPE="TEXT" VALUE="DD/MM/YYYY" SIZE="30">
+<BR>
+	<br>
+	
+DATE OF LEAVING   :<INPUT TYPE="TEXT" VALUE="DD/MM/YYYY" SIZE="30">
+<BR></center>
+<center>---------------------------------------------------------------------------------------------------</center>
+<BR><center>
+SELECT PAYMENT OPTION:
+<select>
+<option value="CREDIT CARD">CREDIT CARD</option>
+<option value="DEBIT CARD">DEBIT CARD</option>
+<option value="NEFT">NEFT</option>
+<option value="NET BANKING">NET BANKING</option>
+</select>
+
+</center>
+<BR>
+<center>
+ PAYMENT GATEWAY:<select>
+<option value="payTM">payTM</option>
+</select>
+<br></center>
+
+
+<BR>
+	<center>---------------------------------------------------------------------------------------------------</center>
+	<br>
+<center><INPUT TYPE="button" VALUE="BOOK NOW" onclick="proceed()" style="font-size:20px; padding:10px 20px; background-color:#E89E00; border:3px solid gray; border-radius:10px; cursor:pointer;"></center>
+<div id="bookingLinks" class="booking-links" style="display:block; text-align:center;">
+  <a class="booking-link" href="weddingbookings/bookings.html">VIEW YOUR WEDDING BOOKINGS</a>
+  <a class="booking-link secondary" href="weddingbookings/index.html">ALL WEDDING BOOKINGS</a>
+</div>
+</FORM>
+
+<img src="q.jpg" height="245" width="1280" style="display:block; margin-top:20px;">
+
+<script>
+function updateBookingLinks() {
+  var bookingLinks = document.getElementById('bookingLinks');
+  if (bookingLinks) {
+    bookingLinks.style.display = 'block';
+  }
+}
+
+window.onload = updateBookingLinks;
+// Wedding Hall Booking (localStorage)
+function abc(x) {
+  x.style.background = "#E89E00";
+}
+function fn() {
+  var x = document.getElementById("FN");
+  if (x) x.value = x.value.toUpperCase();
+}
+function fn2() {
+  var x = document.getElementById("LN");
+  if (x) x.value = x.value.toUpperCase();
+}
+
+function proceed() {
+  var firstNameEl = document.getElementById("FN");
+  var lastNameEl = document.getElementById("LN");
+
+  var firstName = firstNameEl ? firstNameEl.value.trim() : "";
+  var lastName = lastNameEl ? lastNameEl.value.trim() : "";
+
+  var guestsEl = document.querySelector('input[type="number"]');
+  var eventDateEl = document.querySelector('input[type="date"]');
+  var guests = guestsEl ? guestsEl.value : "";
+  var eventDate = eventDateEl ? eventDateEl.value : "";
+
+  var decorationCheckedEl = document.getElementById("decoration");
+  var decorationChecked = decorationCheckedEl ? decorationCheckedEl.checked : false;
+
+  // Two dropdowns on the page: Payment Option and Payment Gateway
+  var selects = document.querySelectorAll("select");
+  var paymentOption = selects && selects.length >= 1 ? selects[0].value : "";
+  var paymentGateway = selects && selects.length >= 2 ? selects[1].value : "";
+
+  if (firstName === "" || lastName === "") {
+    alert("KINDLY FILL ALL THE DETAILS (First name/Last name)");
+    return;
+  }
+
+  var textInputs = document.querySelectorAll('input[type="text"][value="DD/MM/YYYY"]');
+  var bookingDate = textInputs && textInputs[0] ? textInputs[0].value : "";
+  var leavingDate = textInputs && textInputs[1] ? textInputs[1].value : "";
+
+  var booking = {
+    firstName: firstName,
+    lastName: lastName,
+    guests: guests,
+    eventDate: eventDate,
+    decorationService: decorationChecked,
+    bookingDate: bookingDate,
+    leavingDate: leavingDate,
+    paymentOption: paymentOption,
+    paymentGateway: paymentGateway,
+    createdAt: new Date().toISOString()
+  };
+
+  var list = JSON.parse(localStorage.getItem('weddingBookings')) || [];
+  list.push(booking);
+  localStorage.setItem('weddingBookings', JSON.stringify(list));
+  updateBookingLinks();
+
+  alert(firstName + " " + lastName + " successfully submitted (Wedding Hall). ");
+}
+</script>
+
+

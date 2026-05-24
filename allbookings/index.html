@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Bookings</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border: 2px solid #000; /* Border around the table */
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+            border: 1px solid #000; /* Border for cells */
+        }
+        th {
+            background-color: #E89E00;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <h1>All Bookings (Rooms and Games)</h1>
+    <table id="allBookingsTable">
+        <thead>
+            <tr>
+                <th>Type</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Details</th>
+                <th>Date</th>
+                <th>Payment</th>
+            </tr>
+        </thead>
+        <tbody id="allBookingsBody">
+            <!-- All bookings will be displayed here -->
+        </tbody>
+    </table>
+
+    <script>
+        // Function to load and display all bookings from localStorage
+        function loadAllBookings() {
+            const roomBookings = JSON.parse(localStorage.getItem('bookings')) || [];
+            const gameBookings = JSON.parse(localStorage.getItem('gamebookings')) || [];
+            const tbody = document.getElementById('allBookingsBody');
+            tbody.innerHTML = '';
+
+            // Add room bookings
+            roomBookings.forEach(booking => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>Room</td>
+                    <td>${booking.firstName} ${booking.lastName}</td>
+                    <td>${booking.phone}</td>
+                    <td>Bed: ${booking.bedType}, Acc: ${booking.accommodation}, Add: ${booking.additional}</td>
+                    <td>${booking.bookingDate} to ${booking.leavingDate}</td>
+                    <td>${booking.paymentOption} via ${booking.paymentGateway}</td>
+                `;
+                tbody.appendChild(row);
+            });
+
+            // Add game bookings
+            gameBookings.forEach(booking => {
+                const row = document.createElement('tr');
+                row.innerHTML = `
+                    <td>Game</td>
+                    <td>${booking.fullName}</td>
+                    <td>${booking.phone}</td>
+                    <td>Game: ${booking.game}, Timing: ${booking.timing} hours</td>
+                    <td>${booking.bookingDate}</td>
+                    <td>${booking.paymentOption}</td>
+                `;
+                tbody.appendChild(row);
+            });
+        }
+
+        // Load all bookings on page load
+        window.onload = loadAllBookings;
+    </script>
+</body>
+</html></content>
+<parameter name="filePath">c:\Users\Admin\Downloads\Document from__.zip project\allbookings\index.html
